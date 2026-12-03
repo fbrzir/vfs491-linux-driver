@@ -65,3 +65,25 @@ Obtain them from HP under the applicable terms and keep them local.
 - No running the proprietary daemon as a system service until its dependencies
   and behavior are understood.
 - Test in an isolated build/runtime environment first.
+
+
+## معرفی فارسی
+
+این مخزن یک پروژه پژوهشی و آزمایشی برای بررسی امکان راه‌اندازی حسگر اثرانگشت **Validity VFS491** با شناسه USB برابر با `138a:003d` در توزیع‌های جدید لینوکس، با تمرکز اولیه بر Ubuntu 24.04 است.
+
+> **وضعیت: پژوهش و آزمون سازگاری.** در حال حاضر درایور قابل نصب و عملیاتی ارائه نمی‌شود. تا زمان موفقیت آزمون‌های ایزوله، PAM یا کتابخانه سیستمی libfprint را تغییر ندهید.
+
+### محیط هدف
+- لپ‌تاپ آزمایش‌شده: HP ProBook 6570b
+- حسگر: Validity VFS491
+- سیستم‌عامل هدف: Ubuntu 24.04 LTS
+- پشته مشاهده‌شده: fprintd و libfprint نسخه 1.94.x
+
+### عیب‌یابی اولیه
+```bash
+bash scripts/diagnose-vfs491.sh
+```
+
+این اسکریپت فقط اطلاعات دستگاه، سرویس‌ها، بسته‌ها و کتابخانه‌ها را جمع‌آوری کرده و گزارشی در `~/vfs491-recovery/reports/` می‌سازد. هیچ بسته‌ای نصب نمی‌کند، سرویسی را اجرا نمی‌کند و تنظیمات PAM یا کتابخانه‌های سیستم را تغییر نمی‌دهد.
+
+فایل‌های باینری و Firmware اختصاصی HP/Validity را در مخزن Commit نکنید. پیش از هرگونه تغییر PAM یا libfprint، آزمون‌ها باید در محیط ایزوله موفق باشند.
