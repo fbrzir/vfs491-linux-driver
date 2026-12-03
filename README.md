@@ -1,6 +1,4 @@
-[فارسی](README.md) | [English](README.fa.md)
-
-[فارسی](README.md) | [English](README.en.md)
+[English](README.en.md) | [فارسی](README.fa.md)
 
 # Validity VFS491 Linux Driver
 
