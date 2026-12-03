@@ -1,3 +1,5 @@
+[فارسی](README.md) | [English](README.en.md)
+
 # Validity VFS491 Linux Driver
 
 Experimental work to enable the **Validity Sensors VFS491** fingerprint reader
