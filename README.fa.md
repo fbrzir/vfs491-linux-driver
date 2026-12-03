@@ -1,4 +1,4 @@
-[English](README.md)
+[فارسی](README.md) | [English](README.en.md)
 
 # درایور لینوکس Validity VFS491
 
